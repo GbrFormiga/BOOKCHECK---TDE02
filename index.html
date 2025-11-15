@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BiblioCheck - Registro de Aluguéis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div id="home-view" class="view" style="display:none;">
+        <div id="home-content">
+            <div id="main-logo-link" class="easter-egg-image">
+            </div>
+        </div>
+    </div>
+    
+    <div id="main-view" class="view">
+        
+        <header id="app-header">
+            <h1>📖 BiblioCheck</h1>
+            <p>Sistema de Registro de Aluguéis de Livros</p>
+        </header>
+
+        <main>
+            <section class="form-section">
+                <h2>Registrar Novo Aluguel</h2>
+                <form id="registroForm">
+                    <h3>Dados do Livro</h3>
+                    <div>
+                        <label for="titulo">Título do Livro:</label>
+                        <input type="text" id="titulo" required>
+                    </div>
+                    <div>
+                        <label for="idLivro">ID do Livro:</label>
+                        <input type="text" id="idLivro" required>
+                    </div>
+
+                    <h3>Dados do Leitor e Datas</h3>
+                    <div>
+                        <label for="leitor">Nome do Leitor:</label>
+                        <input type="text" id="leitor" required>
+                    </div>
+                    <div>
+                        <label for="telefone">Telefone para Contato:</label>
+                        <input type="tel" id="telefone" required>
+                    </div>
+                    <div>
+                        <label for="endereco">Endereço:</label>
+                        <input type="text" id="endereco" required>
+                    </div>
+                    <div>
+                        <label for="dataAluguel">Data do Aluguel:</label>
+                        <input type="date" id="dataAluguel" required>
+                    </div>
+                    <div>
+                        <label for="dataDevolucao">Data Prevista de Devolução:</label>
+                        <input type="date" id="dataDevolucao" required>
+                    </div>
+                    <button type="submit">Registrar Aluguel</button>
+                </form>
+            </section>
+
+            <section class="registros-section">
+                <h2>Registros Atuais</h2>
+                
+                <div id="search-area">
+                    <input type="search" id="searchField" placeholder="Pesquisar por Nome do Leitor ou ID do Cliente..." aria-label="Pesquisar registro">
+                    <button id="searchButton">Pesquisar</button>
+                </div>
+                
+                <table id="tabelaRegistros">
+                    <thead>
+                        <tr>
+                            <th>ID Cliente</th>
+                            <th>Título</th>
+                            <th>ID Livro</th>
+                            <th>Leitor</th>
+                            <th>Telefone</th>
+                            <th>Endereço</th>
+                            <th>Aluguel</th>
+                            <th>Devolução Prevista</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 BiblioCheck. Todos os direitos legais e ilegais reservados.</p>
+        </footer>
+        
+    </div> 
+
+    <script src="script.js"></script>
+</body>
+</html>
